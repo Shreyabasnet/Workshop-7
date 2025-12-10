@@ -1,0 +1,31 @@
+﻿.monkey-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.monkey-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    background: #fff;
+}
+
+.monkey-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.monkey-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.monkey-card p {
+    color: #555;
+    margin-bottom: 0;
+}

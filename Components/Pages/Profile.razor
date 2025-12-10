@@ -1,0 +1,22 @@
+﻿@page "/profile"
+
+<h2>Student Profile</h2>
+
+@* Student Photo *@
+<img src="@photoPath" alt="Student Photo"
+     style="width:200px; height:auto; border-radius:10px; margin-top:10px;" />
+
+@* Profile Details *@
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch Year:</strong> @batchYear</p>
+
+
+@code {
+    @* Student profile information stored in variables *@
+    string photoPath = "/images/Screenshot 2025-12-10 210643.png"; // image link
+    string studentName = "Shreya Basnet";
+    string courseName = "NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
+
